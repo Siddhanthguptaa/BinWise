@@ -1,0 +1,69 @@
+{
+  "expo": {
+    "name": "BinWise",
+    "slug": "binwise",
+    "icon": "./assets/icon.png",
+    "version": "1.0.0",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "BinWise needs access to your Camera to scan waste items."
+      }
+    },
+    "android": {
+      "compileSdkVersion": 34,
+      "targetSdkVersion": 34,
+      "buildToolsVersion": "34.0.0",
+      "package": "com.binwise",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.INTERNET"
+      ]
+    },
+    "plugins": [
+      "expo-asset",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "compileSdkVersion": 34,
+            "targetSdkVersion": 34,
+            "buildToolsVersion": "34.0.0"
+          }
+        }
+      ],
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "BinWise needs access to your Camera to scan waste items.",
+          "enableMicrophonePermission": false
+        }
+      ]
+    ],
+    "scheme": "binwise",
+    "newArchEnabled": false,
+    "extra": {
+      "eas": {
+        "projectId": "4f3ca5af-48b1-483b-a0fd-d69f389bd803"
+      }
+    }
+  }
+}
