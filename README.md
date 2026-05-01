@@ -129,4 +129,5 @@ MIT License
 
 ---
 
+**Built for SATHACK 2025 at Thapar University**
 **Built with ❤️ for a sustainable future**
